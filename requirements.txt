@@ -1,0 +1,12 @@
+# Python 3.13 (64-bit)
+# PyTorch and torchvision are installed separately by Proje_Baslat_CUDA.exe.
+# Package versions from the original machine were not recorded.
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+xgboost
+joblib
+requests
+gradio

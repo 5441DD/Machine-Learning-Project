@@ -1,0 +1,7 @@
+{
+  "model": "CNN",
+  "split_sha256": "e3e9ec5ca9261b595777ed8228d038bbabdfebdf1217075739885aae84d206d0",
+  "checkpoint_sha256": "4e029815bee8b2124974b4ac94f2535904f43e88dd276da1c6bae9ed279e60ed",
+  "xgboost_sha256": null,
+  "training_split_verified": true
+}

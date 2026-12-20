@@ -1,0 +1,7 @@
+{
+  "model": "XGBoost",
+  "split_sha256": "e3e9ec5ca9261b595777ed8228d038bbabdfebdf1217075739885aae84d206d0",
+  "checkpoint_sha256": "7fe74d384dcbe77b6badd65c09afa8fbed8be4c8a42e0780e96a750d1b231b14",
+  "xgboost_sha256": null,
+  "training_split_verified": false
+}

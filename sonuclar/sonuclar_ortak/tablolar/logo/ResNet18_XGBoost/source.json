@@ -1,0 +1,7 @@
+{
+  "model": "ResNet18_XGBoost",
+  "split_sha256": "e3e9ec5ca9261b595777ed8228d038bbabdfebdf1217075739885aae84d206d0",
+  "checkpoint_sha256": "205dc828ee9dc8d1c6afbde82657fba349f7cb7a12e59b1fe826d01ab46732fa",
+  "xgboost_sha256": "c08b04771574fd46fc663210b1780990e8eb62861b351f22f3af50c46c1e8382",
+  "training_split_verified": true
+}

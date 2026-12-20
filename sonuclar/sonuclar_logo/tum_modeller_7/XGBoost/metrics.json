@@ -1,0 +1,39 @@
+{
+  "model": "XGBoost",
+  "sampled": 100,
+  "annotated": 98,
+  "no_visible_logo": 2,
+  "original": {
+    "n": 98,
+    "accuracy": 0.061224489795918366,
+    "macro_f1": 0.06734126984126984,
+    "mean_true_confidence": 0.05760618074255406
+  },
+  "logo_masked": {
+    "n": 98,
+    "accuracy": 0.05102040816326531,
+    "macro_f1": 0.05166666666666666,
+    "mean_true_confidence": 0.056551509527299475
+  },
+  "accuracy_drop_percentage_points": 1.020408163265306,
+  "random_control_matched_subset": {
+    "original": {
+      "n": 98,
+      "accuracy": 0.061224489795918366,
+      "macro_f1": 0.06734126984126984,
+      "mean_true_confidence": 0.05760618074255406
+    },
+    "logo_masked": {
+      "n": 98,
+      "accuracy": 0.05102040816326531,
+      "macro_f1": 0.05166666666666666,
+      "mean_true_confidence": 0.056551509527299475
+    },
+    "control_masked": {
+      "n": 98,
+      "accuracy": 0.061224489795918366,
+      "macro_f1": 0.06163419913419913,
+      "mean_true_confidence": 0.05820044858276616
+    }
+  }
+}

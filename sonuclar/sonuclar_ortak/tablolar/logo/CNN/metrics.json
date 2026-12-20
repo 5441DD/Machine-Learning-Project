@@ -1,0 +1,39 @@
+{
+  "model": "CNN",
+  "sampled": 100,
+  "annotated": 98,
+  "no_visible_logo": 2,
+  "original": {
+    "n": 98,
+    "accuracy": 0.10204081632653061,
+    "macro_f1": 0.062321004159239454,
+    "mean_true_confidence": 0.06310471406263508
+  },
+  "logo_masked": {
+    "n": 98,
+    "accuracy": 0.10204081632653061,
+    "macro_f1": 0.06766414141414141,
+    "mean_true_confidence": 0.06251877957327785
+  },
+  "accuracy_drop_percentage_points": 0.0,
+  "random_control_matched_subset": {
+    "original": {
+      "n": 98,
+      "accuracy": 0.10204081632653061,
+      "macro_f1": 0.062321004159239454,
+      "mean_true_confidence": 0.06310471406263508
+    },
+    "logo_masked": {
+      "n": 98,
+      "accuracy": 0.10204081632653061,
+      "macro_f1": 0.06766414141414141,
+      "mean_true_confidence": 0.06251877957327785
+    },
+    "control_masked": {
+      "n": 98,
+      "accuracy": 0.10204081632653061,
+      "macro_f1": 0.062471582836032956,
+      "mean_true_confidence": 0.06308114607533326
+    }
+  }
+}

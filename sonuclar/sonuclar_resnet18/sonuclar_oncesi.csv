@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms
+ResNet18,0.563,0.777,0.555,654.407,12.851

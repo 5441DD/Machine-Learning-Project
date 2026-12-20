@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms,train_accuracy
+MLP,0.116,0.271,0.107,3.174,0.003,0.915

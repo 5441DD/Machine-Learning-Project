@@ -1,0 +1,39 @@
+{
+  "model": "RandomForest",
+  "sampled": 100,
+  "annotated": 98,
+  "no_visible_logo": 2,
+  "original": {
+    "n": 98,
+    "accuracy": 0.04081632653061224,
+    "macro_f1": 0.026495726495726495,
+    "mean_true_confidence": 0.0546192457796259
+  },
+  "logo_masked": {
+    "n": 98,
+    "accuracy": 0.04081632653061224,
+    "macro_f1": 0.029292929292929294,
+    "mean_true_confidence": 0.053553412199817164
+  },
+  "accuracy_drop_percentage_points": 0.0,
+  "random_control_matched_subset": {
+    "original": {
+      "n": 98,
+      "accuracy": 0.04081632653061224,
+      "macro_f1": 0.026495726495726495,
+      "mean_true_confidence": 0.0546192457796259
+    },
+    "logo_masked": {
+      "n": 98,
+      "accuracy": 0.04081632653061224,
+      "macro_f1": 0.029292929292929294,
+      "mean_true_confidence": 0.053553412199817164
+    },
+    "control_masked": {
+      "n": 98,
+      "accuracy": 0.05102040816326531,
+      "macro_f1": 0.04335839598997493,
+      "mean_true_confidence": 0.054110522140567656
+    }
+  }
+}

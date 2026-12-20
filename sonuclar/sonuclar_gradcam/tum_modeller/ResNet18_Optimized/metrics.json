@@ -1,0 +1,10 @@
+{
+  "model": "ResNet18_Optimized",
+  "n": 100,
+  "accuracy": 0.57,
+  "mean_logo_cam_mass": 0.015013973145182625,
+  "logo_mass_count": 98,
+  "target_layer": "layer4[-1]",
+  "target": "original predicted class logit, same target after masking",
+  "independent_heatmap_normalization": true
+}

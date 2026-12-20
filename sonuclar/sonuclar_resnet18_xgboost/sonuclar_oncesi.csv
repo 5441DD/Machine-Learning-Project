@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms
+ResNet18+XGBoost,0.546,0.74,0.542,27.382,13.588

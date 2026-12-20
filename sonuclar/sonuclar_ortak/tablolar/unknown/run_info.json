@@ -1,0 +1,14 @@
+{
+  "split_sha256": "e3e9ec5ca9261b595777ed8228d038bbabdfebdf1217075739885aae84d206d0",
+  "models": [
+    "CNN",
+    "ResNet18",
+    "ResNet18_Optimized",
+    "ResNet18_XGBoost",
+    "RandomForest",
+    "XGBoost",
+    "MLP"
+  ],
+  "mode": "unknown",
+  "annotations_sha256": null
+}

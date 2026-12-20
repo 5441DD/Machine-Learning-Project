@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms,train_accuracy
+CNN,0.125,0.324,0.066,539.091,4.129,0.158

@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms
+CNN,0.124,0.308,0.059,539.091,3.987

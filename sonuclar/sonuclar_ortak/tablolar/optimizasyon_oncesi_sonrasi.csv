@@ -1,0 +1,3 @@
+model,Macro-F1 (validation)
+ResNet18,0.5550472613957413
+Optimize ResNet18,0.5530810140228567

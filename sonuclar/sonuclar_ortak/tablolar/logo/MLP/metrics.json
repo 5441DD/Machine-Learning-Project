@@ -1,0 +1,39 @@
+{
+  "model": "MLP",
+  "sampled": 100,
+  "annotated": 98,
+  "no_visible_logo": 2,
+  "original": {
+    "n": 98,
+    "accuracy": 0.07142857142857142,
+    "macro_f1": 0.06913992869875223,
+    "mean_true_confidence": 0.08151133353499063
+  },
+  "logo_masked": {
+    "n": 98,
+    "accuracy": 0.07142857142857142,
+    "macro_f1": 0.06464646464646465,
+    "mean_true_confidence": 0.0801509539475718
+  },
+  "accuracy_drop_percentage_points": 0.0,
+  "random_control_matched_subset": {
+    "original": {
+      "n": 98,
+      "accuracy": 0.07142857142857142,
+      "macro_f1": 0.06913992869875223,
+      "mean_true_confidence": 0.08151133353499063
+    },
+    "logo_masked": {
+      "n": 98,
+      "accuracy": 0.07142857142857142,
+      "macro_f1": 0.06464646464646465,
+      "mean_true_confidence": 0.0801509539475718
+    },
+    "control_masked": {
+      "n": 98,
+      "accuracy": 0.09183673469387756,
+      "macro_f1": 0.0844399881164587,
+      "mean_true_confidence": 0.08327008063878222
+    }
+  }
+}

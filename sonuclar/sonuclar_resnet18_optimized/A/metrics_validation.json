@@ -1,0 +1,15 @@
+{
+  "name": "A",
+  "batch_size": 32,
+  "dropout": 0.3,
+  "lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "best_epoch": 15,
+  "epochs_run": 15,
+  "val_accuracy": 0.54421768707483,
+  "val_f1_macro": 0.5216195066734688,
+  "train_accuracy": 0.8372693726937269,
+  "val_loss": 1.5479708658594664,
+  "seconds": 1310.563783599995,
+  "training_seconds": 1120.5253883000405
+}

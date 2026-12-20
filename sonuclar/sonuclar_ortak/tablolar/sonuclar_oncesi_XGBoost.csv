@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms
+XGBoost,0.112,0.269,0.095,43.448,0.056

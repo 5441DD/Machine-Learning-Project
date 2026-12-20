@@ -1,0 +1,4 @@
+model,n,accuracy,mean_logo_cam_mass,logo_mass_count,target_layer,target,independent_heatmap_normalization
+CNN,100,0.1,0.014602040752158839,98,features[-2],"original predicted class logit, same target after masking",True
+ResNet18,100,0.54,0.014084681888335832,98,layer4[-1],"original predicted class logit, same target after masking",True
+ResNet18_Optimized,100,0.57,0.015013973145182625,98,layer4[-1],"original predicted class logit, same target after masking",True

@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms
+MLP,0.099,0.274,0.101,9.403,0.005

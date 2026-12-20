@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms,train_accuracy
+XGBoost,0.091,0.248,0.083,2.324,0.006,0.909

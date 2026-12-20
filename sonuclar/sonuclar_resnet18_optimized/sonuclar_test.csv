@@ -1,0 +1,2 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms,train_accuracy
+ResNet18-Optimized,0.577,0.776,0.548,1011.556,11.899,0.974

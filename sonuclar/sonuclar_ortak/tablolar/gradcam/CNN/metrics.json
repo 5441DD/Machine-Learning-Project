@@ -1,0 +1,10 @@
+{
+  "model": "CNN",
+  "n": 100,
+  "accuracy": 0.1,
+  "mean_logo_cam_mass": 0.014602040752158839,
+  "logo_mass_count": 98,
+  "target_layer": "features[-2]",
+  "target": "original predicted class logit, same target after masking",
+  "independent_heatmap_normalization": true
+}

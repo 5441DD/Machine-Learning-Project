@@ -1,0 +1,15 @@
+{
+  "name": "C",
+  "batch_size": 16,
+  "dropout": 0.3,
+  "lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "best_epoch": 15,
+  "epochs_run": 15,
+  "val_accuracy": 0.5578231292517006,
+  "val_f1_macro": 0.5530810140228567,
+  "train_accuracy": 0.8955719557195572,
+  "val_loss": 1.5235855036041364,
+  "seconds": 1178.6031913999468,
+  "training_seconds": 1011.5558504000655
+}
