@@ -54,8 +54,9 @@ b = pd.read_csv("data/kayitlar/split_deneme_temiz.csv")
 
 b_tablo = pd.DataFrame()
 b_tablo["yol"] = b["dosya"].str.replace("data/raw/", "data/fotograflar/b/", regex=False)
-b_tablo["marka"] = b["sinif"]                                   #unknown'larda sinif = "unknown"
+b_tablo["marka"] = b["sinif"]                                   #unknownlarda sinif = "unknown"
 b_tablo["bolum"] = b["split"].replace("validation", "val")      #onun adı validation, bizimki val
+b_tablo["grup"] = b["grup"]#onun grup numaraları
 
 #unknown fotoğrafların bölüm adlarını bizimkine çevir
 bilinmeyen_mi = b_tablo["marka"] == "unknown"
@@ -71,6 +72,9 @@ b_tablo = b_tablo[var_mi]
 
 #bizim unknown'ları çıkar (onunkilerle aynı fotoğraflar olabilir)
 df = df[df["marka"] != "unknown"]
+ilk_grup = b["grup"].max() + 1
+df["grup"] = range(ilk_grup, ilk_grup + len(df))
+
 
 df = pd.concat([df, b_tablo], ignore_index=True)
 ####
