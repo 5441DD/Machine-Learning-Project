@@ -1,19 +1,16 @@
 import os
 import pandas as pd
-import shutil
 from PIL import Image
-import imagehash
-import numpy as np
 from sklearn.model_selection import train_test_split
 
 
 
 kayitlar = []
-for klasor in sorted(os.listdir("data/ayiklanan")):
+for klasor in sorted(os.listdir("data/fotograflar/a")):
     marka = "unknown" if klasor.startswith("unknown") else klasor
-    for dosya in sorted(os.listdir(f"data/ayiklanan/{klasor}")):
+    for dosya in sorted(os.listdir(f"data/fotograflar/a/{klasor}")):
         if dosya.lower().endswith((".jpg", ".jpeg", ".png")):
-            kayitlar.append({"yol": f"data/ayiklanan/{klasor}/{dosya}", "marka": marka})
+            kayitlar.append({"yol": f"data/fotograflar/a/{klasor}/{dosya}", "marka": marka})
 #fotoğraflar bulundu tabloya ekle
 df = pd.DataFrame(kayitlar)
 print(len(df), "adet fotoğraf bulundu")
@@ -21,17 +18,6 @@ print(len(df), "adet fotoğraf bulundu")
 
 
 #Part2 Kopyaları ayır ve benzerleri grupla
-
-#Global değişkenler
-KOPYA_BOUND = 3     #parmak izleri bu kadar az farklıysa kopya
-GRUP_BOUND = 10     #bu kadar az farklıysa aynı arabanın seri çekimi
-os.makedirs("data/elenen", exist_ok=True)
-
-
-onceki = []          # daha önce bakılan fotoğraflar: (marka, parmak izi, grup no)
-grup_listesi = []    # her fotoğrafın grup numarası
-ayrilacak = []       # kopya ya da bozuk dosyaların satır numaraları
-yeni_grup_no = 0
 
 saglam = []
 for yol in df["yol"]:
@@ -60,5 +46,33 @@ df.loc[test.index, "bolum"] = "test"
 df.loc[unk_val.index, "bolum"] = "unknown_val"
 df.loc[unk_test.index, "bolum"] = "unknown_test"
 
+
+
+####
+#Part4 arkadaşın 10 markasını ekle (onun grup bazlı bölmesi korunuyor)
+b = pd.read_csv("data/kayitlar/split_deneme_temiz.csv")
+
+b_tablo = pd.DataFrame()
+b_tablo["yol"] = b["dosya"].str.replace("data/raw/", "data/fotograflar/b/", regex=False)
+b_tablo["marka"] = b["sinif"]                                   #unknown'larda sinif = "unknown"
+b_tablo["bolum"] = b["split"].replace("validation", "val")      #onun adı validation, bizimki val
+
+#unknown fotoğrafların bölüm adlarını bizimkine çevir
+bilinmeyen_mi = b_tablo["marka"] == "unknown"
+b_tablo.loc[bilinmeyen_mi & (b_tablo["bolum"] == "val"), "bolum"] = "unknown_val"
+b_tablo.loc[bilinmeyen_mi & (b_tablo["bolum"] == "test"), "bolum"] = "unknown_test"
+
+#CSV'deki dosyalar klasörde gerçekten var mı?
+var_mi = []
+for yol in b_tablo["yol"]:
+    var_mi.append(os.path.exists(yol))
+print("Arkadaşın CSV'sinde olup klasörde bulunamayan:", var_mi.count(False))
+b_tablo = b_tablo[var_mi]
+
+#bizim unknown'ları çıkar (onunkilerle aynı fotoğraflar olabilir)
+df = df[df["marka"] != "unknown"]
+
+df = pd.concat([df, b_tablo], ignore_index=True)
+####
 df.to_csv("data/split.csv", index=False)
 print(pd.crosstab(df["marka"], df["bolum"], margins=True, margins_name="TOPLAM"))

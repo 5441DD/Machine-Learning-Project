@@ -1,0 +1,5 @@
+kosul,RandomForest,XGBoost,MLP
+normal,0.122,0.091,0.116
+karanlik,0.077,0.075,0.072
+bulanik,0.116,0.096,0.118
+uzak,0.123,0.087,0.116

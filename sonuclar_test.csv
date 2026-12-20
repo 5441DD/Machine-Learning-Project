@@ -1,4 +1,0 @@
-model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms
-RandomForest,0.158,0.384,0.137,0.392,0.274
-XGBoost,0.186,0.418,0.163,3.236,0.025
-MLP,0.13,0.412,0.132,0.629,0.011
