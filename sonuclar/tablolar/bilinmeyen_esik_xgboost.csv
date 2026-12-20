@@ -1,0 +1,2 @@
+model,guven_esigi,test_roc_auc,test_pr_auc,bilinmeyen_yakalama,bilinen_reddetme
+XGBoost,0.236,0.602,0.344,0.155,0.068

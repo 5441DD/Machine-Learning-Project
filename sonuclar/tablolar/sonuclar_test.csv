@@ -1,0 +1,4 @@
+model,accuracy,top3,macro_f1,egitim_sn,tahmin_ms,train_accuracy
+RandomForest,0.158,0.384,0.137,1.499,0.609,1.0
+XGBoost,0.186,0.418,0.163,14.704,0.048,1.0
+MLP,0.13,0.412,0.132,4.8,0.129,0.901
