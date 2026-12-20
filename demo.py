@@ -2,7 +2,7 @@ import numpy as np
 import gradio as gr
 
 #proje_A.py baştan sona çalışır, sonra bu değişkenler buraya gelir
-from proje_A import BOYUT, scaler, pca, le, xgb_son
+from proje_A import BOYUT, scaler, pca, rf_son
 
 print("Eğitim bitti, demo açılıyor...")
 
@@ -17,11 +17,11 @@ def marka_tahmin_et(resim):
     z = pca.transform(scaler.transform([vektor]))
 
     #her marka için olasılık
-    olasiliklar = xgb_son.predict_proba(z)[0]
+    olasiliklar = rf_son.predict_proba(z)[0]
 
     sonuc = {}
-    for i in range(len(le.classes_)):
-        sonuc[le.classes_[i]] = float(olasiliklar[i])
+    for i in range(len(rf_son.classes_)):
+        sonuc[rf_son.classes_[i]] = float(olasiliklar[i])
     return sonuc
 
 

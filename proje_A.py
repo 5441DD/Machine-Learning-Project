@@ -481,3 +481,20 @@ ax2.legend()
 
 plt.savefig("sonuclar/grafikler/bilinmeyen_roc_pr_xgboost.png", dpi=150, bbox_inches="tight")
 print("Kaydedildi: bilinmeyen_esik_xgboost.csv, bilinmeyen_roc_pr_xgboost.png")
+
+
+#####################################################################
+#Eğitilmiş modelleri kaydet (arkadaş kendi testlerinde yükleyebilsin)
+import joblib
+
+kayit = {
+    "BOYUT": BOYUT,          #64
+    "scaler": scaler,        #train setiyle fit edilmiş StandardScaler
+    "pca": pca,              #train setiyle fit edilmiş PCA (100 bileşen)
+    "le": le,                #XGBoost için marka <-> sayı dönüştürücü
+    "rf": rf_son,            #final Random Forest
+    "xgb": xgb_son,          #final XGBoost
+    "mlp": mlp_son,          #final MLP
+}
+joblib.dump(kayit, "sonuclar/model/klasik_modeller.joblib")
+print("Kaydedildi sonuclar/model/klasik_modeller.joblib")
